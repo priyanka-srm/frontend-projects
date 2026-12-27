@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/test-repo/team-roster-app-site/',
+  base: '/frontend-projects/team-roster-app-site/',
   build: {
     outDir: '../team-roster-app-site',
     emptyOutDir: true,
