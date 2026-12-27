@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/test-repo/styleflow-navbar-site/",
+  base: "/frontend-projects/styleflow-navbar-site/",
   build: {
     outDir: "../../styleflow-navbar-site",
     emptyOutDir: true,
